@@ -62,3 +62,4 @@ Set one save folder per type of work in the preferences before your first downlo
 Wondershare and EagleGet are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour of the software may differ between releases and Windows builds.
 
 <!-- m:84449fab57 -->
+
